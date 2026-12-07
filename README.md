@@ -9,7 +9,7 @@
   <img src="https://komarev.com/ghpvc/?username=Zufishan14&style=for-the-badge&color=a78bfa&label=PROFILE+VIEWS" alt="Profile views">
 </p>
 
-**[🧭 Pick your path](#-pick-your-path)** · **[🛠️ Stack](#%EF%B8%8F-stack-click-to-explore)** · **[💼 Experience](#-experience)** · **[🚀 Projects](#-projects)** · **[🏆 Wins](#-wins)** · **[📊 Stats](#-stats)**
+**[🧭 Pick your path](#-pick-your-path)** · **[🛠️ Stack](#%EF%B8%8F-stack-click-to-explore)** · **[💼 Experience](#-experience)** · **[🏆 Wins](#-wins)**
 
 </div>
 
@@ -28,22 +28,6 @@ I build **data-heavy, AI-powered enterprise software from the database up**: mul
 ## 🧭 Pick your path
 
 Click whichever sounds like you.
-
-<details>
-<summary><b>👔 I'm hiring</b> &nbsp;<sub>(the 20-second version)</sub></summary>
-
-<br>
-
-| | |
-|---|---|
-| **Role** | Software Engineer, full-stack with a strong backend and data lean |
-| **Now** | G Five Mart, building *G5 Map* as a custom Odoo module |
-| **Before** | Kroolo, built most of a multi-tenant BSM/ITSM platform and the Slack and Teams AI bots |
-| **Superpower** | Schema design, integrations, shipping LLM features reliably |
-| **Education** | B.Tech CS (AI & ML), Dayananda Sagar University, 2025 |
-| **Reach me** | [LinkedIn](https://www.linkedin.com/in/mohammed-zufishan-a7851b198) · [Email](mailto:mohammedzufishan@gmail.com) |
-
-</details>
 
 <details>
 <summary><b>🧑‍💻 I'm an engineer</b> &nbsp;<sub>(show me the hard parts)</sub></summary>
@@ -65,29 +49,6 @@ Click whichever sounds like you.
 I enjoy early-stage product work, hackathons and AI agent tooling. If you have a messy problem and a blank repo, [email me](mailto:mohammedzufishan@gmail.com).
 
 </details>
-
----
-
-## 🧠 How I think about data
-
-The shape of the ticket-ingestion pipeline I built at Kroolo:
-
-```mermaid
-flowchart LR
-    G([📧 Gmail<br/>Pub/Sub]) --> I
-    O([📨 Outlook<br/>Graph]) --> I
-    S([💬 Slack / Teams]) --> I
-    P([🌐 Portal / Bulk import]) --> I
-    I{{🔁 Idempotent<br/>ingestion}} --> T[(🗄️ Multi-tenant<br/>PostgreSQL)]
-    T --> SLA[⏱️ SLA engine]
-    T --> AI[🤖 LLM features]
-    SLA --> D([📊 Dashboards])
-    AI --> D
-    classDef hot fill:#f472b6,stroke:#be185d,color:#111;
-    classDef cool fill:#22d3ee,stroke:#0e7490,color:#111;
-    class I hot
-    class T cool
-```
 
 ---
 
@@ -204,48 +165,6 @@ TanStack Query · Zustand · shadcn/ui · AWS (EC2, S3, Lambda) · CI/CD
 
 ---
 
-## 🚀 Projects
-
-<table>
-<tr>
-<td valign="top" width="50%">
-
-### 🧩 AgentFlow
-🥉 *3rd place, MicroLabs Hackathon 2025*
-
-A drag-and-drop builder for multi-step AI agents.
-
-<details><summary>Under the hood</summary>
-
-- LangGraph for planning, tool calling and memory
-- End-to-end RAG pipeline
-- MCP-style tool layer for Jira, Google Drive and Slack
-- Guardrails run before any automated action
-
-</details>
-
-</td>
-<td valign="top" width="50%">
-
-### 🎥 Intelligent Video Surveillance
-*Computer vision, 2024–2025*
-
-Real-time surveillance with a modular, cloud-ready design.
-
-<details><summary>Under the hood</summary>
-
-- YOLOv8, FaceNet, LSTM and OpenCV
-- 92%+ accuracy
-- Built for cloud deployment and IoT integration
-
-</details>
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🏆 Wins
 
 - 🥉 **3rd place**, MicroLabs Hackathon 2025, for AgentFlow
@@ -255,12 +174,7 @@ Real-time surveillance with a modular, cloud-ready design.
 
 ---
 
-## 📊 Stats
-
 <div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Zufishan14&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zufishan14&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
 
 <details>
 <summary>🥚 <sub>psst… there's a secret here</sub></summary>
