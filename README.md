@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" alt="Mohammed Zufishan, Software Engineer" width="100%">
+<img src="assets/hero-git.svg" alt="Mohammed Zufishan, Software Engineer" width="100%">
 
 <p>
   <a href="https://www.linkedin.com/in/mohammed-zufishan-a7851b198"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
