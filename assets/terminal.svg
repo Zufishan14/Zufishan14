@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 300" width="820" height="300" role="img" aria-label="Terminal demo">
+  <style>
+    .t{font:15px ui-monospace,Menlo,Consolas,monospace;fill:#e2e8f0}
+    .p{fill:#22d3ee}.ok{fill:#4ade80}.dim{fill:#64748b}.hl{fill:#f472b6}
+    .l{opacity:0;animation:show 12s infinite}
+    @keyframes show{0%{opacity:0}var(--a,5%){opacity:0}100%{opacity:1}}
+    .l1{animation-name:a1}.l2{animation-name:a2}.l3{animation-name:a3}.l4{animation-name:a4}.l5{animation-name:a5}.l6{animation-name:a6}
+    @keyframes a1{0%,2%{opacity:0}4%,92%{opacity:1}98%,100%{opacity:0}}
+    @keyframes a2{0%,18%{opacity:0}20%,92%{opacity:1}98%,100%{opacity:0}}
+    @keyframes a3{0%,34%{opacity:0}36%,92%{opacity:1}98%,100%{opacity:0}}
+    @keyframes a4{0%,50%{opacity:0}52%,92%{opacity:1}98%,100%{opacity:0}}
+    @keyframes a5{0%,66%{opacity:0}68%,92%{opacity:1}98%,100%{opacity:0}}
+    @keyframes a6{0%,78%{opacity:0}80%,92%{opacity:1}98%,100%{opacity:0}}
+    .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
+  </style>
+  <rect width="820" height="300" rx="12" fill="#0f172a"/>
+  <rect width="820" height="36" rx="12" fill="#1e293b"/><rect y="24" width="820" height="12" fill="#1e293b"/>
+  <circle cx="22" cy="18" r="6" fill="#ef4444"/><circle cx="42" cy="18" r="6" fill="#f59e0b"/><circle cx="62" cy="18" r="6" fill="#22c55e"/>
+  <text x="410" y="23" text-anchor="middle" class="t dim" style="font-size:12px">zufishan@bengaluru — zsh</text>
+  <g class="t">
+    <text class="l l1" x="24" y="72"><tspan class="p">❯</tspan> whoami</text>
+    <text class="l l2" x="24" y="102"><tspan class="ok">✔</tspan> Mohammed Zufishan <tspan class="dim">· Software Engineer · Bengaluru</tspan></text>
+    <text class="l l3" x="24" y="132"><tspan class="ok">✔</tspan> stack <tspan class="dim">Python · TypeScript · PostgreSQL · FastAPI · Next.js</tspan></text>
+    <text class="l l4" x="24" y="162"><tspan class="ok">✔</tspan> now <tspan class="dim">building G5 Map on Odoo @ G Five Mart</tspan></text>
+    <text class="l l5" x="24" y="192"><tspan class="hl">★</tspan> 3rd place <tspan class="p">MicroLabs Hackathon 2025</tspan></text>
+    <text class="l l6" x="24" y="232"><tspan class="p">❯</tspan> <tspan class="cur">▋</tspan></text>
+  </g>
+</svg>

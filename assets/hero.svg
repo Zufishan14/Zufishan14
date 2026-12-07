@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-label="Mohammed Zufishan, Software Engineer">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#05070f"/><stop offset="1" stop-color="#0d0a24"/></linearGradient>
+<linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/></linearGradient>
+<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="55"/></filter>
+<clipPath id="c"><rect width="1000" height="340" rx="18"/></clipPath>
+</defs>
+<g clip-path="url(#c)">
+<rect width="1000" height="340" fill="url(#bg)"/>
+<g filter="url(#b)" opacity=".75">
+<ellipse cx="220" cy="120" rx="170" ry="90" fill="#22d3ee" opacity=".55"><animate attributeName="cx" values="220;420;220" dur="14s" repeatCount="indefinite"/><animate attributeName="cy" values="120;200;120" dur="11s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="560" cy="260" rx="200" ry="90" fill="#a78bfa" opacity=".55"><animate attributeName="cx" values="560;340;560" dur="16s" repeatCount="indefinite"/></ellipse>
+<ellipse cx="820" cy="110" rx="170" ry="100" fill="#f472b6" opacity=".45"><animate attributeName="cx" values="820;640;820" dur="13s" repeatCount="indefinite"/><animate attributeName="cy" values="110;190;110" dur="9s" repeatCount="indefinite"/></ellipse>
+</g>
+<rect width="1000" height="340" fill="#05070f" opacity=".35"/>
+<text x="500" y="92" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" letter-spacing="6" fill="#cbd5e1" font-weight="600">SOFTWARE ENGINEER</text>
+<text x="500" y="178" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="68" font-weight="800" fill="#fff" letter-spacing="-1">Mohammed Zufishan</text>
+<line x1="440" y1="205" x2="560" y2="205" stroke="url(#g)" stroke-width="3" stroke-linecap="round"/>
+<text x="500" y="262" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="url(#g)" font-weight="700" opacity="1">Building products that scale.<animate attributeName="opacity" values="1;1;1;0;0" keyTimes="0.000;0.040;0.290;0.330;1.000" dur="9s" repeatCount="indefinite"/></text><text x="500" y="262" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="url(#g)" font-weight="700" opacity="0">Turning messy data into clean products.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.333;0.373;0.627;0.667;1.000" dur="9s" repeatCount="indefinite"/></text><text x="500" y="262" text-anchor="middle" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="26" fill="url(#g)" font-weight="700" opacity="0">Shipping AI that actually works.<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0.000;0.667;0.707;0.960;1.000;1.000" dur="9s" repeatCount="indefinite"/></text>
+<text x="500" y="308" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13" fill="#94a3b8" letter-spacing="1">Python · TypeScript · PostgreSQL · FastAPI · Next.js</text>
+</g></svg>
